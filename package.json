@@ -12,7 +12,9 @@
     "serve:all": "npm run build:all && npm run start:all",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "heroku-postbuild": "npm --prefix Backend ci --include=dev && npm run build:all",
+    "start": "npm --prefix Backend start"
   },
   "dependencies": {
     "@heroui/react": "^3.2.6",
