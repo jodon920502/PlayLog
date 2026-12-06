@@ -14,7 +14,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "heroku-postbuild": "npm --prefix Backend ci --include=dev && npm run build:all",
-    "start": "npm --prefix Backend start"
+    "start": "npm --prefix Backend run start:heroku"
   },
   "dependencies": {
     "@heroui/react": "^3.2.6",
