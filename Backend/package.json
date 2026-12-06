@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "dotenv run -f .env -- tsx watch src/server.ts",
     "build": "tsc",
-    "start:heroku": "node dist/server.js",
     "start": "dotenv run -f .env.production -- node dist/server.js"
   },
   "keywords": [],
